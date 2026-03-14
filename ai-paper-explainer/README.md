@@ -1,6 +1,6 @@
 # 🧠 AI Research Paper Explainer with x402 Micropayments
 
-> A CLI-based AI agent that explains research papers after receiving payment using the **x402 micropayment protocol**. Powered by **Groq AI** (llama3-70b-8192).
+> A CLI-based AI agent that explains research papers after receiving payment using the **x402 micropayment protocol**. Powered by **Groq AI** (meta-llama/llama-4-scout-17b-16e-instruct).
 
 ---
 
